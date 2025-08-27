@@ -23,7 +23,7 @@ namespace CrudTest.API.Controllers
         #region list
 
         [HttpGet("list")]
-        public async Task<IActionResult> List(FilterProductsDto filter)
+        public async Task<IActionResult> List([FromQuery]FilterProductsDto filter)
         {
             IQueryable<Product> query = _context
                 .Products
